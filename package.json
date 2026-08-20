@@ -5,7 +5,7 @@
     "bugs": "https://github.com/trailheadapps/lwc-recipes-oss/issues",
     "dependencies": {
         "compression": "^1.7.4",
-        "express": "^4.17.1",
+        "express": "^4.22.0",
         "helmet": "^4.5.0"
     },
     "description": "Lightning Web Components Recipes Open Source",
@@ -18,7 +18,7 @@
         "jest-canvas-mock": "^2.3.1",
         "lwc-recipes-oss-ui-components": "^0.3.2",
         "lwc-services": "^3.0.4",
-        "moment": "^2.29.1",
+        "moment": "^2.29.4",
         "prettier": "^2.2.1"
     },
     "engines": {
